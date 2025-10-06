@@ -1,0 +1,33 @@
+{
+  "name": "bright-cloud-studio/contao-document-tracker",
+  "description": "Document Tracking System for Contao 5.3 and 4.13 (Legacy Compatible)",
+  "type": "contao-bundle",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Bright Cloud Studio",
+      "email": "info@brightcloudstudio.com"
+    }
+  ],
+  "require": {
+    "php": ">=8.0",
+    "contao/core-bundle": "^4.13 || ^5.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "Bcs\\DocumentTrackerBundle\\": "src/"
+    },
+    "classmap": [
+      "src/Resources/contao"
+    ],
+    "exclude-from-classmap": [
+      "src/Resources/contao/config/",
+      "src/Resources/contao/dca/",
+      "src/Resources/contao/languages/",
+      "src/Resources/contao/templates/"
+    ]
+  },
+  "extra": {
+    "contao-manager-plugin": "Bcs\\DocumentTrackerBundle\\ContaoManager\\Plugin"
+  }
+}
